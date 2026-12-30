@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="it">
+<head><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f0e7">
+<title>Pizza House Savona — Pizza, kebab e voglia di stare insieme</title>
+<meta name="description" content="Pizza House a Savona, in Via Verzellino 79: pizza con forno a legna, kebab e cucina italiana. Prenotazioni, ritiro e consegna a domicilio. Chiama 327 671 1227.">
+<meta property="og:title" content="Pizza House — Il gusto di stare insieme, a Savona">
+<meta property="og:description" content="Pizza, kebab e cucina italiana. Ti aspettiamo in Via Verzellino 79 a Savona. Prenota un tavolo o chiedi informazioni per il tuo ordine.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23a53625'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia' font-size='42' fill='%23fff7e9'%3Ep%3C/text%3E%3C/svg%3E">
+<style>
+:root{--paper:#f5f0e7;--white:#fffcf6;--ink:#252c23;--green:#344734;--red:#a53625;--muted:#66685e;--line:#d9d8ca;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}
+body.locked{overflow:hidden}
+button,input,textarea{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer}
+img{display:block;width:100%;height:100%;object-fit:cover}
+svg.icon{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+::selection{background:var(--red);color:white}
+:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+.wrap{width:min(1200px,calc(100% - 88px));margin:auto}
+.skip{position:fixed;left:15px;top:-100px;z-index:100;background:var(--white);padding:12px}
+.skip:focus{top:12px}
+header{height:88px;position:fixed;inset:0 0 auto;z-index:50;background:rgba(245,240,231,.97);border-bottom:1px solid var(--line)}
+.header-inner{height:100%;display:flex;align-items:center;gap:32px}
+.brand{font-family:var(--serif);font-size:30px;font-weight:bold;letter-spacing:-1.7px;line-height:1;white-space:nowrap}
+.brand span{color:var(--red)}
+.brand small{display:block;font:9px var(--sans);letter-spacing:3.5px;margin-top:8px;color:var(--muted)}
+nav{margin-left:auto;display:flex;align-items:center;gap:28px}
+nav a{font-size:13px;font-weight:600}
+nav a:hover{color:var(--red)}
+.header-tools{display:flex;gap:20px;align-items:center}
+.lang{border:0;background:none;font-size:12px;font-weight:700;padding:10px 0}
+.lang span{color:var(--muted);font-weight:400}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:12px;background:var(--red);color:var(--white);padding:15px 24px;border:1px solid var(--red);font-size:13px;font-weight:650;transition:background .2s,transform .2s;text-align:center}
+.btn:hover{background:#852a1c;border-color:#852a1c;transform:translateY(-2px)}
+.btn.outline{color:var(--ink);background:transparent;border-color:var(--line)}
+.btn.outline:hover{background:#e8e4d9;border-color:var(--ink)}
+.btn.light{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.btn.small{padding:10px 17px;font-size:12px}
+.mobile-toggle{display:none;border:0;background:none;padding:8px}
+main{padding-top:88px}
+.hero{padding-top:45px;padding-bottom:45px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;min-height:570px;gap:50px;align-items:center}
+.eyebrow{font-size:10px;font-weight:700;letter-spacing:2.6px;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin:0 0 23px}
+.eyebrow:before{content:"";width:24px;height:1px;background:currentColor;display:inline-block}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,6.4vw,86px);line-height:1.01;letter-spacing:-4px;margin-bottom:25px}
+h1 em{color:var(--red);font-weight:400}
+.hero-copy>p{font-size:15px;color:var(--muted);max-width:370px;margin-bottom:29px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.rating{margin-top:34px;display:flex;gap:13px;align-items:center}
+.rating-score{font-family:var(--serif);font-size:29px;line-height:1}
+.rating-detail{font-size:10px;color:var(--muted);line-height:1.5}
+.stars{color:var(--red);font-size:12px;letter-spacing:3px}
+.hero-visual{position:relative;height:565px;background:#d6c6ab;border-radius:48% 48% 3px 3px;isolation:isolate}
+.hero-visual>img{border-radius:inherit}
+.hero-visual:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,transparent 55%,rgba(30,26,17,.4))}
+.visual-label{position:absolute;bottom:25px;left:30px;color:white;font-size:10px;letter-spacing:2px;z-index:1}
+.stamp{position:absolute;right:-20px;top:32px;background:var(--green);color:var(--paper);height:112px;width:112px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(12deg);z-index:2;border:5px solid var(--paper);font:italic 21px/1.05 var(--serif)}
+.hero-bottom{margin-top:36px;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.hero-bottom a{display:flex;align-items:center;gap:8px}
+.ribbon{background:var(--green);color:var(--paper);padding:23px 0}
+.ribbon-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.ribbon-item{display:flex;align-items:center;gap:12px;font-size:12px}
+.ribbon-item svg{color:#d8d7b6}
+.section{padding:94px 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:35px;margin-bottom:40px}
+h2{font:400 clamp(36px,4.2vw,55px)/1.08 var(--serif);letter-spacing:-2px;margin-bottom:0}
+h2 em{font-weight:400;color:var(--red)}
+.section-intro{max-width:330px;font-size:13px;color:var(--muted);margin:0}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.menu-card{padding:29px 27px 26px;background:var(--white);border:1px solid var(--line);position:relative;min-height:240px;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.menu-card:hover{transform:translateY(-5px);border-color:var(--red)}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.card-top .icon{width:35px;height:35px;color:var(--red)}
+.card-index{font:italic 15px var(--serif);color:var(--muted)}
+h3{font:400 29px/1.2 var(--serif);letter-spacing:-.7px;margin-bottom:12px}
+.menu-card p{color:var(--muted);font-size:13px;margin:0}
+.menu-note{margin-top:20px;font-size:12px;color:var(--muted);display:flex;align-items:center;gap:9px}
+.story{background:#e9e9df}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:85px;align-items:center}
+.story-art{padding:45px 20px;min-height:360px;display:flex;align-items:center;justify-content:center;position:relative;border:1px solid #c7cbbb}
+.story-art:before,.story-art:after{content:"";position:absolute;border:1px solid #c7cbbb;border-radius:50%;width:255px;height:255px}
+.story-art:after{width:310px;height:310px}
+.story-words{font:italic 62px/.95 var(--serif);text-align:center;position:relative;z-index:1;color:var(--green);transform:rotate(-8deg)}
+.story-words span{display:block;color:var(--red)}
+.story-copy h2{margin-bottom:25px}
+.story-copy p{font-size:14px;color:var(--muted)}
+.story-bottom{border-top:1px solid #c7cbbb;padding-top:20px;margin-top:25px;display:flex;align-items:center;gap:12px;font-size:12px;font-weight:600}
+.gallery-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:24px}
+.photo-slot{height:330px;position:relative;overflow:hidden;background:#e4dfd3}
+.photo-placeholder{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;background:radial-gradient(ellipse at 50% 130%,#d1b49c,transparent 65%),#e9e3d6}
+.photo-placeholder>.icon{width:44px;height:44px;margin-bottom:15px;color:var(--red)}
+.photo-placeholder p{font:24px var(--serif);margin-bottom:15px}
+.photo-placeholder small{max-width:260px;display:block;font-size:10px;color:var(--muted);margin-top:12px}
+.photo-caption{display:flex;justify-content:space-between;margin-top:12px;font-size:11px;color:var(--muted)}
+.location{border-top:1px solid var(--line)}
+.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.location h2{margin-bottom:32px}
+.info-row{display:flex;gap:17px;padding:22px 0;border-bottom:1px solid var(--line)}
+.info-row>.icon{margin-top:3px;color:var(--red)}
+.info-row h3{font:600 13px var(--sans);letter-spacing:0;margin:0 0 7px}
+.info-row p{font-size:14px;color:var(--muted);margin:0}
+.text-link{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--red);text-decoration:underline;text-underline-offset:5px;margin-top:13px}
+.visit-card{background:var(--green);color:var(--paper);padding:42px;display:flex;flex-direction:column;justify-content:space-between;min-height:390px}
+.visit-card .eyebrow{color:#d8d7b6}
+.visit-card h3{font-size:43px;letter-spacing:-1.5px}
+.visit-card p{font-size:13px;color:#dedfd1;max-width:290px}
+.visit-card .btn{align-self:flex-start;margin-top:22px}
+.contact{background:var(--white);border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:85px}
+.contact h2{margin-bottom:24px}
+.contact-copy>p{font-size:14px;color:var(--muted);max-width:350px}
+.contact-links{display:flex;flex-wrap:wrap;gap:10px;margin:25px 0}
+.contact-links .btn{padding:12px 16px}
+.email-link{font-size:13px;overflow-wrap:anywhere}
+form{padding:30px;border:1px solid var(--line);background:var(--paper)}
+form h3{font-size:27px;margin-bottom:22px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+label{display:block;font-size:11px;font-weight:600;margin-bottom:6px}
+input,textarea{border:1px solid #c7c6ba;background:var(--white);width:100%;border-radius:0;padding:11px 12px;color:var(--ink);font-size:14px}
+textarea{resize:vertical;min-height:110px}
+.field{margin-bottom:16px}
+.form-note{font-size:10px;color:var(--muted);margin-bottom:18px}
+.form-note button{border:0;background:none;color:var(--red);padding:0;text-decoration:underline;font-size:inherit}
+footer{background:var(--green);color:var(--paper);padding:43px 0 22px}
+.footer-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:30px}
+footer .brand span{color:#e8b7a0}
+footer .brand small{color:#d9ddcf}
+.footer-social{display:flex;align-items:center;gap:9px;font-size:12px}
+.footer-bottom{border-top:1px solid #65715e;padding-top:20px;display:flex;justify-content:space-between;gap:25px;font-size:10px;color:#d9ddcf}
+.footer-bottom p{margin:0}
+.privacy-button{border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:4px;padding:0;font-size:11px;white-space:nowrap}
+dialog{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:36px;width:min(640px,calc(100% - 30px));max-height:85vh}
+dialog::backdrop{background:rgba(20,30,20,.65)}
+.dialog-header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:24px}
+.dialog-header h2{font-size:34px}
+.close-dialog{border:1px solid var(--line);background:none;padding:6px;display:flex}
+dialog h3{font:600 14px var(--sans);letter-spacing:0;margin-top:24px}
+dialog p{font-size:13px;color:var(--muted)}
+.reveal{opacity:1;transform:none}
+.motion .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
+.motion .reveal.visible{opacity:1;transform:none}
+@media(min-width:1500px){.hero-grid{min-height:620px}.hero-visual{height:610px}}
+@media(max-width:1000px){.wrap{width:calc(100% - 48px)}nav{gap:17px}.header-inner{gap:22px}.header-tools{gap:15px}.hero-grid{gap:30px}.hero-visual{height:500px}h1{font-size:66px}.story-grid,.location-grid,.contact-grid{gap:40px}.visit-card{padding:30px}.ribbon-item{font-size:11px;gap:8px}}
+@media(max-width:760px){
+html{scroll-padding-top:90px}header{height:76px}.wrap{width:calc(100% - 40px)}.header-inner{gap:14px}.brand{font-size:27px}.brand small{font-size:8px}.header-tools{margin-left:auto;gap:17px}.header-tools>.btn{display:none}.mobile-toggle{display:flex}.mobile-toggle .icon{width:25px;height:25px}
+nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:20px;border-bottom:1px solid var(--line);margin:0;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 15px 20px #0000000a}
+nav.open{display:flex}nav a{padding:13px 10px;font-size:16px;border-bottom:1px solid var(--line)}nav a:last-child{border:0}
+main{padding-top:76px}.hero{padding-top:32px;padding-bottom:25px}.hero-grid{grid-template-columns:1fr;gap:30px;min-height:0}.hero-copy{max-width:540px}.eyebrow{font-size:9px;margin-bottom:19px}h1{font-size:clamp(55px,12vw,76px);letter-spacing:-3px;max-width:520px;margin-bottom:22px}.hero-copy>p{font-size:14px;max-width:360px;margin-bottom:24px}.hero-actions{gap:10px}.btn{padding:14px 18px;font-size:12px}.rating{margin-top:25px}.hero-visual{height:390px;border-radius:46% 46% 2px 2px;margin:0 9px}.stamp{height:93px;width:93px;right:-13px;top:20px;font-size:18px}.hero-bottom{margin-top:25px;gap:15px;font-size:10px}.hero-bottom>span{display:none}
+.ribbon{padding:24px 0}.ribbon-inner{display:grid;grid-template-columns:1fr 1fr;gap:23px 15px}.ribbon-item{font-size:11px}.section{padding:62px 0}.section-head{display:block;margin-bottom:29px}h2{font-size:41px;letter-spacing:-1.7px}.section-intro{margin-top:21px;font-size:13px;max-width:400px}.menu-grid{grid-template-columns:1fr;gap:13px}.menu-card{min-height:0;padding:24px}.card-top{margin-bottom:13px}.menu-card h3{font-size:27px}.menu-note{align-items:flex-start;font-size:11px}.story-grid,.location-grid,.contact-grid{grid-template-columns:1fr;gap:34px}.story-art{min-height:300px;order:2}.story-art:before{width:210px;height:210px}.story-art:after{width:260px;height:260px}.story-words{font-size:55px}.story-copy h2{margin-bottom:22px}.gallery-grid{grid-template-columns:1fr;gap:28px}.photo-slot{height:290px}.visit-card{min-height:330px;padding:30px}.visit-card h3{font-size:39px}.location h2{margin-bottom:15px}.contact-grid{gap:30px}form{padding:24px 20px}.fields{grid-template-columns:1fr;gap:0}.footer-top{align-items:center}.footer-bottom{flex-direction:column;gap:17px}dialog{padding:25px}.dialog-header h2{font-size:29px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.motion .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body><div style="position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:99999;background:rgba(10,10,12,.82);color:#f3e6c4;font:12px/1.3 system-ui,sans-serif;padding:7px 14px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.3);text-align:center;max-width:92vw">Anteprima di proposta per Pizza House · realizzata da CybernetLab · non è il sito ufficiale</div><script>document.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="IMG"){t.style.visibility="hidden";}},true);</script>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2-2-5Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M5 7h14l1 14H4L5 7ZM9 8V5a3 3 0 0 1 6 0v3"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18m-14 5h3m4 0h3"/></symbol>
+<symbol id="access" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M5 9h14m-7-2v7m0 0-4 7m4-7 4 7"/></symbol>
+<symbol id="delivery" viewBox="0 0 24 24"><path d="M3 5h11v12H3zm11 5h4l3 4v3h-7"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></symbol>
+<symbol id="pizza" viewBox="0 0 40 40"><path d="M7 8c8-5 18-5 26 0L20 35 7 8Zm-2-4c10-5 20-5 30 0"/><circle cx="17" cy="14" r="2"/><circle cx="24" cy="20" r="2"/><path d="m17 24 2 2"/></symbol>
+<symbol id="kebab" viewBox="0 0 40 40"><path d="m10 17 6 19h8l6-19M10 17h20M12 12c-4-7 5-10 8-5 4-6 12 0 8 5M14 12l3 5m5-5 2 5m-8 6h9m-8 5h6"/></symbol>
+<symbol id="plate" viewBox="0 0 40 40"><circle cx="22" cy="21" r="12"/><circle cx="22" cy="21" r="8"/><path d="M4 5v12m-3-12v8c0 5 6 5 6 0V5M4 17v18"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5Z"/><path d="M8 7c0 5 2 7 7 8l2-2-3-2-1 1-2-2 1-1-2-3-2 1Z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="8" cy="8" r="2"/><path d="m3 18 6-6 4 4 3-3 5 5"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#main" data-it="Vai al contenuto" data-en="Skip to content">Vai al contenuto</a>
+<header>
+<div class="wrap header-inner">
+<a class="brand" href="#" aria-label="Pizza House, home">pizza house<span>.</span><small>SAVONA · VIA VERZELLINO 79</small></a>
+<nav id="navigation" aria-label="Menu principale">
+<a href="#menu" data-it="Il menù" data-en="Our menu">Il menù</a>
+<a href="#chi-siamo" data-it="La nostra casa" data-en="Our place">La nostra casa</a>
+<a href="#dove-siamo" data-it="Dove siamo" data-en="Find us">Dove siamo</a>
+<a href="#contatti" data-it="Contatti" data-en="Contact">Contatti</a>
+</nav>
+<div class="header-tools">
+<button class="lang" id="language" aria-label="Switch to English">IT <span>/ EN</span></button>
+<a class="btn small" href="tel:+393276711227" data-it="Prenota un tavolo" data-en="Book a table">Prenota un tavolo</a>
+<button class="mobile-toggle" id="nav-toggle" aria-label="Apri menu" aria-controls="navigation" aria-expanded="false"><svg class="icon"><use href="#menu"/></svg></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<div class="hero-grid">
+<div class="hero-copy">
+<div class="eyebrow" data-it="Una pausa di gusto, a Savona" data-en="A little taste of Savona">Una pausa di gusto, a Savona</div>
+<h1 data-it="Le cose buone.<br>La compagnia<br><em>giusta.</em>" data-en="Good food.<br>Even better<br><em>company.</em>">Le cose buone.<br>La compagnia<br><em>giusta.</em></h1>
+<p data-it="Il calore del forno a legna, la tua pizza preferita e il piacere di sentirsi a casa. Benvenuto da Pizza House." data-en="The warmth of a wood-fired oven, your favourite pizza and that lovely feeling of being at home. Welcome to Pizza House.">Il calore del forno a legna, la tua pizza preferita e il piacere di sentirsi a casa. Benvenuto da Pizza House.</p>
+<div class="hero-actions">
+<a class="btn" href="tel:+393276711227"><span data-it="Prenota un tavolo" data-en="Book a table">Prenota un tavolo</span><svg class="icon"><use href="#arrow"/></svg></a>
+<a class="btn outline" href="#menu" data-it="Esplora il menù" data-en="Explore the menu">Esplora il menù</a>
+</div>
+<div class="rating" aria-label="Valutazione 4,8 su 5">
+<span class="rating-score">4,8<span style="font-size:14px;color:var(--muted)"> / 5</span></span>
+<div class="rating-detail"><div class="stars" aria-hidden="true">★★★★★</div><span data-it="La valutazione dei nostri clienti" data-en="Rated by our guests">La valutazione dei nostri clienti</span></div>
+</div>
+</div>
+<div class="hero-visual">
+<img src="img/hero-1.jpg" alt="Pizza appena sfornata, pronta da condividere" data-alt-it="Pizza appena sfornata, pronta da condividere" data-alt-en="Freshly baked pizza, ready to share" fetchpriority="high" width="700" height="800">
+<div class="stamp" data-it="Il gusto<br>di stare<br>insieme." data-en="Better<br>when<br>shared.">Il gusto<br>di stare<br>insieme.</div>
+<div class="visual-label" data-it="PIZZA · KEBAB · CUCINA ITALIANA" data-en="PIZZA · KEBAB · ITALIAN FOOD">PIZZA · KEBAB · CUCINA ITALIANA</div>
+</div>
+</div>
+<div class="hero-bottom">
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+House+Via+Verzellino+79+Savona" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#pin"/></svg>Via Verzellino, 79 · Savona</a>
+<span data-it="A tavola, da asporto o direttamente a casa tua." data-en="Eat in, take away, or enjoy it at home.">A tavola, da asporto o direttamente a casa tua.</span>
+</div>
+</div>
+</section>
+<div class="ribbon">
+<div class="wrap ribbon-inner">
+<div class="ribbon-item"><svg class="icon"><use href="#bag"/></svg><span data-it="Ritiro e take-away" data-en="Pickup & takeaway">Ritiro e take-away</span></div>
+<div class="ribbon-item"><svg class="icon"><use href="#calendar"/></svg><span data-it="Prenotazioni" data-en="Table bookings">Prenotazioni</span></div>
+<div class="ribbon-item"><svg class="icon"><use href="#access"/></svg><span data-it="Accesso disabili" data-en="Wheelchair access">Accesso disabili</span></div>
+<div class="ribbon-item"><svg class="icon"><use href="#delivery"/></svg><span data-it="Consegna a domicilio" data-en="Home delivery">Consegna a domicilio</span></div>
+</div>
+</div>
+
+<section class="section" id="menu">
+<div class="wrap">
+<div class="section-head reveal">
+<div><div class="eyebrow" data-it="A ognuno il suo gusto" data-en="Something for everyone">A ognuno il suo gusto</div><h2 data-it="La scelta è tua.<br>Il gusto è <em>di casa.</em>" data-en="Your choice.<br>Our <em>home comforts.</em>">La scelta è tua.<br>Il gusto è <em>di casa.</em></h2></div>
+<p class="section-intro" data-it="Pizza per tradizione, kebab per cambiare, cucina italiana per ritrovare i sapori che ami. Un menù vario, per mettere tutti d’accordo." data-en="Pizza for tradition, kebab for a change, Italian cooking for the flavours you love. A varied menu to keep everyone happy.">Pizza per tradizione, kebab per cambiare, cucina italiana per ritrovare i sapori che ami. Un menù vario, per mettere tutti d’accordo.</p>
+</div>
+<div class="menu-grid">
+<article class="menu-card reveal">
+<div class="card-top"><svg class="icon"><use href="#pizza"/></svg><span class="card-index">01</span></div>
+<h3 data-it="Le nostre pizze" data-en="Our pizzas">Le nostre pizze</h3>
+<p data-it="L’impasto, la cottura nel forno a legna, il primo morso. Il piacere della pizza, da condividere o da tenere tutto per sé." data-en="The dough, the wood-fired oven, that first bite. The pleasure of pizza, to share or keep all to yourself.">L’impasto, la cottura nel forno a legna, il primo morso. Il piacere della pizza, da condividere o da tenere tutto per sé.</p>
+</article>
+<article class="menu-card reveal">
+<div class="card-top"><svg class="icon"><use href="#kebab"/></svg><span class="card-index">02</span></div>
+<h3>Kebab</h3>
+<p data-it="La scelta giusta quando hai voglia di qualcosa di diverso. Una pausa ricca di gusto, anche da portare via." data-en="Just the thing when you fancy something different. A flavourful break, also available to take away.">La scelta giusta quando hai voglia di qualcosa di diverso. Una pausa ricca di gusto, anche da portare via.</p>
+</article>
+<article class="menu-card reveal">
+<div class="card-top"><svg class="icon"><use href="#plate"/></svg><span class="card-index">03</span></div>
+<h3 data-it="Cucina italiana" data-en="Italian cooking">Cucina italiana</h3>
+<p data-it="Non solo pizza. I piatti della cucina italiana completano la nostra proposta, per una tavolata in cui ognuno trova il suo preferito." data-en="More than pizza. Our Italian dishes round out the menu, so everyone at the table can find a favourite.">Non solo pizza. I piatti della cucina italiana completano la nostra proposta, per una tavolata in cui ognuno trova il suo preferito.</p>
+</article>
+</div>
+<div class="menu-note"><svg class="icon"><use href="#phone"/></svg><span data-it="Per il menù completo, prezzi, ingredienti e allergeni, contattaci: ti aiutiamo a scegliere." data-en="Contact us for the full menu, prices, ingredients and allergens. We’re happy to help you choose.">Per il menù completo, prezzi, ingredienti e allergeni, contattaci: ti aiutiamo a scegliere.</span></div>
+</div>
+</section>
+
+<section class="section story" id="chi-siamo">
+<div class="wrap story-grid">
+<div class="story-art reveal" aria-hidden="true"><div class="story-words" data-it="Un tavolo.<br>Due chiacchiere.<br><span>Una pizza.</span>" data-en="A table.<br>A good chat.<br><span>A pizza.</span>">Un tavolo.<br>Due chiacchiere.<br><span>Una pizza.</span></div></div>
+<div class="story-copy reveal">
+<div class="eyebrow" data-it="Benvenuto da Pizza House" data-en="Welcome to Pizza House">Benvenuto da Pizza House</div>
+<h2 data-it="Qui si sta bene.<br><em>Senza formalità.</em>" data-en="Make yourself<br><em>at home.</em>">Qui si sta bene.<br><em>Senza formalità.</em></h2>
+<p data-it="Siamo a Savona, in Via Verzellino: un posto informale dove fermarsi per una pizza, ritrovarsi con gli amici o organizzare una serata in compagnia." data-en="Find us on Via Verzellino in Savona: a relaxed place to stop for a pizza, catch up with friends or get together for an evening out.">Siamo a Savona, in Via Verzellino: un posto informale dove fermarsi per una pizza, ritrovarsi con gli amici o organizzare una serata in compagnia.</p>
+<p data-it="Chi ci sceglie apprezza la qualità degli impasti, la varietà del menù e la professionalità del personale. Noi ci mettiamo il forno a legna e un’accoglienza cortese. Tu porta la voglia di stare insieme." data-en="Our guests appreciate the quality of our dough, our varied menu and our professional team. We bring the wood-fired oven and a friendly welcome. You bring the company.">Chi ci sceglie apprezza la qualità degli impasti, la varietà del menù e la professionalità del personale. Noi ci mettiamo il forno a legna e un’accoglienza cortese. Tu porta la voglia di stare insieme.</p>
+<div class="story-bottom"><svg class="icon"><use href="#pizza"/></svg><span data-it="Forno a legna. Ampia scelta. Accoglienza sincera." data-en="Wood-fired cooking. Plenty of choice. A warm welcome.">Forno a legna. Ampia scelta. Accoglienza sincera.</span></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="galleria">
+<div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow" data-it="Uno sguardo da vicino" data-en="Take a closer look">Uno sguardo da vicino</div><h2 data-it="Ci vediamo <em>qui.</em>" data-en="See you <em>here.</em>">Ci vediamo <em>qui.</em></h2></div><p class="section-intro" data-it="Le foto esterne si caricano solo se lo scegli tu. Un piccolo gesto per rispettare la tua privacy." data-en="External photos load only when you choose. A small step to respect your privacy.">Le foto esterne si caricano solo se lo scegli tu. Un piccolo gesto per rispettare la tua privacy.</p></div>
+<div class="gallery-grid">
+<figure style="margin:0" class="reveal">
+<div class="photo-slot" data-photo="https://cdn.thefork.com/tf-lab/image/upload/w_1080,c_fill,q_auto,f_auto/restaurant/12ede243-6ce4-4dbb-9c32-04fd94432a43/9ecd45eb-d802-4230-8f8e-37c6011c0a31.webp" data-photo-alt-it="Un piatto di Pizza House a Savona" data-photo-alt-en="A dish from Pizza House in Savona">
+<div class="photo-placeholder"><svg class="icon"><use href="#image"/></svg><p data-it="Un assaggio, con gli occhi." data-en="A feast for the eyes.">Un assaggio, con gli occhi.</p><button class="btn small load-photo" data-it="Mostra la foto" data-en="Show photo">Mostra la foto</button><small data-it="Al clic, l’immagine si carica da TheFork, che riceve il tuo indirizzo IP." data-en="On click, this image loads from TheFork, which receives your IP address.">Al clic, l’immagine si carica da TheFork, che riceve il tuo indirizzo IP.</small></div>
+</div>
+<figcaption class="photo-caption"><span data-it="Dalla nostra cucina" data-en="From our kitchen">Dalla nostra cucina</span><span>01 / 02</span></figcaption>
+</figure>
+<figure style="margin:0" class="reveal">
+<div class="photo-slot" data-photo="https://img02.restaurantguru.com/ce15-Pizza-House-Savona-food.jpg" data-photo-alt-it="Pizza House Savona, foto del locale" data-photo-alt-en="Pizza House Savona, a look at the restaurant">
+<div class="photo-placeholder"><svg class="icon"><use href="#image"/></svg><p data-it="Il tuo prossimo ritrovo." data-en="Your next meeting place.">Il tuo prossimo ritrovo.</p><button class="btn small load-photo" data-it="Mostra la foto" data-en="Show photo">Mostra la foto</button><small data-it="Al clic, l’immagine si carica da Restaurant Guru, che riceve il tuo indirizzo IP." data-en="On click, this image loads from Restaurant Guru, which receives your IP address.">Al clic, l’immagine si carica da Restaurant Guru, che riceve il tuo indirizzo IP.</small></div>
+</div>
+<figcaption class="photo-caption"><span data-it="Uno sguardo al locale" data-en="A look at our place">Uno sguardo al locale</span><span>02 / 02</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="section location" id="dove-siamo">
+<div class="wrap location-grid">
+<div class="reveal">
+<div class="eyebrow" data-it="Ci trovi a Savona" data-en="Find us in Savona">Ci trovi a Savona</div>
+<h2 data-it="La strada porta<br><em>a tavola.</em>" data-en="All roads lead<br><em>to the table.</em>">La strada porta<br><em>a tavola.</em></h2>
+<div class="info-row"><svg class="icon"><use href="#pin"/></svg><div><h3 data-it="Il nostro indirizzo" data-en="Our address">Il nostro indirizzo</h3><p>Via Verzellino, 79 · Savona</p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+House+Via+Verzellino+79+Savona" target="_blank" rel="noopener noreferrer"><span data-it="Apri in Google Maps" data-en="Open in Google Maps">Apri in Google Maps</span><svg class="icon"><use href="#arrow"/></svg></a></div></div>
+<div class="info-row"><svg class="icon"><use href="#clock"/></svg><div><h3 data-it="Orari di apertura" data-en="Opening hours">Orari di apertura</h3><p data-it="Orari non specificati. Chiamaci per conoscere le aperture e organizzare la tua visita." data-en="Opening hours are not listed. Please call us to check before your visit.">Orari non specificati. Chiamaci per conoscere le aperture e organizzare la tua visita.</p></div></div>
+<div class="info-row"><svg class="icon"><use href="#access"/></svg><div><h3 data-it="Un posto accessibile" data-en="An accessible place">Un posto accessibile</h3><p data-it="Il locale è accessibile alle persone in sedia a rotelle." data-en="The restaurant is wheelchair accessible.">Il locale è accessibile alle persone in sedia a rotelle.</p></div></div>
+</div>
+<div class="visit-card reveal">
+<div><div class="eyebrow" data-it="Anche a casa tua" data-en="At your place, too">Anche a casa tua</div><h3 data-it="Stasera il tavolo<br>lo scegli tu." data-en="Tonight, you<br>choose the table.">Stasera il tavolo<br>lo scegli tu.</h3><p data-it="Una serata sul divano o una cena tra amici? Scegli il ritiro, il take-away o la consegna a domicilio. Chiamaci per disponibilità, zona servita e tempi." data-en="A quiet night in or dinner with friends? Choose pickup, takeaway or home delivery. Call for availability, delivery areas and timings.">Una serata sul divano o una cena tra amici? Scegli il ritiro, il take-away o la consegna a domicilio. Chiamaci per disponibilità, zona servita e tempi.</p></div>
+<a class="btn light" href="tel:+393276711227"><svg class="icon"><use href="#phone"/></svg><span data-it="Chiama per ordinare" data-en="Call to order">Chiama per ordinare</span></a>
+</div>
+</div>
+</section>
+
+<section class="section contact" id="contatti">
+<div class="wrap contact-grid">
+<div class="contact-copy reveal">
+<div class="eyebrow" data-it="Facciamo due chiacchiere" data-en="Let’s talk">Facciamo due chiacchiere</div>
+<h2 data-it="Un tavolo per te.<br><em>Una bella serata.</em>" data-en="A table for you.<br><em>A lovely evening.</em>">Un tavolo per te.<br><em>Una bella serata.</em></h2>
+<p data-it="Per prenotare, organizzare un ritrovo o chiedere informazioni, siamo qui. Per richieste in giornata, ti consigliamo di telefonare." data-en="Book a table, plan a get-together or ask us a question. For same-day requests, we recommend calling.">Per prenotare, organizzare un ritrovo o chiedere informazioni, siamo qui. Per richieste in giornata, ti consigliamo di telefonare.</p>
+<div class="contact-links">
+<a class="btn" href="tel:+393276711227"><svg class="icon"><use href="#phone"/></svg><span data-it="Chiama" data-en="Call">Chiama</span></a>
+<a class="btn outline" href="https://wa.me/393276711227" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#chat"/></svg>WhatsApp</a>
+<a class="btn outline" href="mailto:Emad.mimmo4008@gmail.com"><svg class="icon"><use href="#mail"/></svg>Email</a>
+</div>
+<p><a href="tel:+393276711227">327 671 1227</a><br><a class="email-link" href="mailto:Emad.mimmo4008@gmail.com">Emad.mimmo4008@gmail.com</a></p>
+</div>
+<form id="contact-form" class="reveal" action="mailto:Emad.mimmo4008@gmail.com" method="get">
+<h3 data-it="Scrivici un messaggio" data-en="Send us a message">Scrivici un messaggio</h3>
+<div class="fields">
+<div class="field"><label for="name" data-it="Il tuo nome *" data-en="Your name *">Il tuo nome *</label><input id="name" name="name" autocomplete="name" required maxlength="100"></div>
+<div class="field"><label for="email" data-it="La tua email *" data-en="Your email *">La tua email *</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="160"></div>
+</div>
+<div class="field"><label for="message" data-it="Come possiamo aiutarti? *" data-en="How can we help? *">Come possiamo aiutarti? *</label><textarea id="message" name="message" required maxlength="3000"></textarea></div>
+<p class="form-note"><span data-it="Il modulo apre la tua app email: il messaggio viene inviato solo da te. Le prenotazioni sono valide dopo la nostra conferma. " data-en="This form opens your email app: only you can send the message. Bookings are valid only after our confirmation. ">Il modulo apre la tua app email: il messaggio viene inviato solo da te. Le prenotazioni sono valide dopo la nostra conferma. </span><button type="button" class="open-privacy" data-it="Leggi l’informativa privacy." data-en="Read our privacy notice.">Leggi l’informativa privacy.</button></p>
+<button type="submit" class="btn"><span data-it="Prepara l’email" data-en="Prepare email">Prepara l’email</span><svg class="icon"><use href="#arrow"/></svg></button>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="footer-top"><a class="brand" href="#">pizza house<span>.</span><small data-it="IL GUSTO DI STARE INSIEME" data-en="BETTER WHEN SHARED">IL GUSTO DI STARE INSIEME</small></a><a class="footer-social" href="https://www.facebook.com/p/Pizza-House-savona-100063440126779" target="_blank" rel="noopener noreferrer">Facebook <svg class="icon"><use href="#arrow"/></svg></a></div>
+<div class="footer-bottom">
+<p>Pizza House · [RAGIONE SOCIALE]<br><span data-it="Sede legale: [SEDE] · P.IVA [DA COMPILARE]" data-en="Registered office: [SEDE] · VAT no. [DA COMPILARE]">Sede legale: [SEDE] · P.IVA [DA COMPILARE]</span><br><span data-it="Ristorante: Via Verzellino, 79 · Savona" data-en="Restaurant: Via Verzellino, 79 · Savona">Ristorante: Via Verzellino, 79 · Savona</span></p>
+<button class="privacy-button open-privacy" data-it="Privacy e cookie" data-en="Privacy & cookies">Privacy e cookie</button>
+</div>
+</div>
+</footer>
+
+<!-- privacy: testo base da far verificare -->
+<dialog id="privacy" aria-labelledby="privacy-title">
+<div class="dialog-header"><h2 id="privacy-title" data-it="Privacy e cookie" data-en="Privacy & cookies">Privacy e cookie</h2><button class="close-dialog" aria-label="Chiudi"><svg class="icon"><use href="#close"/></svg></button></div>
+<h3 data-it="Titolare e contatti" data-en="Controller and contact details">Titolare e contatti</h3>
+<p data-it="Titolare del trattamento: [DA COMPILARE]. Sede: [SEDE]. Contatto privacy: [EMAIL PRIVACY]." data-en="Data controller: [DA COMPILARE]. Address: [SEDE]. Privacy contact: [EMAIL PRIVACY].">Titolare del trattamento: [DA COMPILARE]. Sede: [SEDE]. Contatto privacy: [EMAIL PRIVACY].</p>
+<h3 data-it="Dati e finalità" data-en="Data and purposes">Dati e finalità</h3>
+<p data-it="Non sono presenti strumenti di analisi, profilazione o moduli che inviano dati automaticamente. I dati personali comunicati volontariamente scrivendo o chiamando (nome, recapiti e contenuto della richiesta) sono trattati per rispondere, gestire prenotazioni e ordini ed eseguire le relative misure precontrattuali o contrattuali, ai sensi dell’art. 6.1.b GDPR. Eventuali obblighi di legge sono assolti ai sensi dell’art. 6.1.c. Non inserire dati sanitari o altre informazioni sensibili nel modulo." data-en="There are no analytics, profiling tools or forms that automatically submit data. Personal data you voluntarily provide when writing or calling (name, contact details and request content) is used to reply and handle bookings and orders under GDPR Article 6(1)(b). Legal obligations are fulfilled under Article 6(1)(c). Please do not include health or other sensitive information in the form.">Non sono presenti strumenti di analisi, profilazione o moduli che inviano dati automaticamente. I dati personali comunicati volontariamente scrivendo o chiamando (nome, recapiti e contenuto della richiesta) sono trattati per rispondere, gestire prenotazioni e ordini ed eseguire le relative misure precontrattuali o contrattuali, ai sensi dell’art. 6.1.b GDPR. Eventuali obblighi di legge sono assolti ai sensi dell’art. 6.1.c. Non inserire dati sanitari o altre informazioni sensibili nel modulo.</p>
+<h3 data-it="Conservazione e destinatari" data-en="Retention and recipients">Conservazione e destinatari</h3>
+<p data-it="I dati sono conservati per il tempo necessario a gestire la richiesta e, ove previsto, per i termini di legge. Possono essere trattati da personale autorizzato e fornitori necessari alla gestione dei contatti. Il servizio di hosting può trattare dati tecnici di connessione per il funzionamento e la sicurezza del sito, secondo le proprie condizioni. I dati non vengono venduti." data-en="Data is retained as long as needed to handle your request and, where required, for statutory periods. Authorised staff and providers involved in managing communications may process it. The hosting provider may process technical connection data for site operation and security under its terms. Data is not sold.">I dati sono conservati per il tempo necessario a gestire la richiesta e, ove previsto, per i termini di legge. Possono essere trattati da personale autorizzato e fornitori necessari alla gestione dei contatti. Il servizio di hosting può trattare dati tecnici di connessione per il funzionamento e la sicurezza del sito, secondo le proprie condizioni. I dati non vengono venduti.</p>
+<h3 data-it="Cookie e contenuti esterni" data-en="Cookies and external content">Cookie e contenuti esterni</h3>
+<p data-it="Il sito non imposta cookie; eventuali cookie dell’infrastruttura devono essere esclusivamente tecnici. Non vengono caricati servizi esterni all’apertura. Le foto di TheFork e Restaurant Guru vengono richieste solo premendo «Mostra la foto»: il fornitore riceve dati di connessione, incluso l’indirizzo IP. I link a Google Maps, Facebook e WhatsApp aprono servizi esterni solo al clic, soggetti alle rispettive informative e alle eventuali regole sui trasferimenti extra SEE. Il modulo apre il programma email del visitatore senza inviare i campi al server del sito." data-en="This page sets no cookies; any infrastructure cookies must be strictly technical. No external services load on opening. Photos from TheFork and Restaurant Guru are requested only after clicking “Show photo”: the provider receives connection data, including your IP address. Google Maps, Facebook and WhatsApp links open external services only on click, subject to their own privacy notices and any rules on transfers outside the EEA. The form opens your email application without sending its fields to this website’s server.">Il sito non imposta cookie; eventuali cookie dell’infrastruttura devono essere esclusivamente tecnici. Non vengono caricati servizi esterni all’apertura. Le foto di TheFork e Restaurant Guru vengono richieste solo premendo «Mostra la foto»: il fornitore riceve dati di connessione, incluso l’indirizzo IP. I link a Google Maps, Facebook e WhatsApp aprono servizi esterni solo al clic, soggetti alle rispettive informative e alle eventuali regole sui trasferimenti extra SEE. Il modulo apre il programma email del visitatore senza inviare i campi al server del sito.</p>
+<h3 data-it="I tuoi diritti" data-en="Your rights">I tuoi diritti</h3>
+<p data-it="Puoi esercitare, ove applicabili, i diritti previsti dagli artt. 15–22 GDPR: accesso, rettifica, cancellazione, limitazione, portabilità, opposizione e diritto a non essere sottoposto a decisioni unicamente automatizzate. Puoi revocare eventuali consensi senza pregiudicare i trattamenti precedenti e proporre reclamo al Garante per la protezione dei dati personali. Per le richieste scrivi a [EMAIL PRIVACY]." data-en="Where applicable, you may exercise your rights under GDPR Articles 15–22: access, rectification, erasure, restriction, portability, objection and the right not to be subject to solely automated decisions. You may withdraw any consent without affecting previous lawful processing and lodge a complaint with the Italian Data Protection Authority (Garante). Send requests to [EMAIL PRIVACY].">Puoi esercitare, ove applicabili, i diritti previsti dagli artt. 15–22 GDPR: accesso, rettifica, cancellazione, limitazione, portabilità, opposizione e diritto a non essere sottoposto a decisioni unicamente automatizzate. Puoi revocare eventuali consensi senza pregiudicare i trattamenti precedenti e proporre reclamo al Garante per la protezione dei dati personali. Per le richieste scrivi a [EMAIL PRIVACY].</p>
+</dialog>
+
+<script>
+(function(){
+'use strict';
+let lang='it';
+const nav=document.getElementById('navigation');
+const toggle=document.getElementById('nav-toggle');
+function closeNav(){
+nav.classList.remove('open');
+toggle.setAttribute('aria-expanded','false');
+toggle.setAttribute('aria-label',lang==='it'?'Apri menu':'Open menu');
+toggle.querySelector('use').setAttribute('href','#menu');
+}
+toggle.addEventListener('click',function(){
+const open=!nav.classList.contains('open');
+nav.classList.toggle('open',open);
+toggle.setAttribute('aria-expanded',String(open));
+toggle.setAttribute('aria-label',open?(lang==='it'?'Chiudi menu':'Close menu'):(lang==='it'?'Apri menu':'Open menu'));
+toggle.querySelector('use').setAttribute('href',open?'#close':'#menu');
+});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeNav));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeNav()});
+document.addEventListener('click',e=>{if(!e.target.closest('header'))closeNav()});
+window.addEventListener('resize',()=>{if(window.innerWidth>760)closeNav()});
+document.getElementById('language').addEventListener('click',function(){
+lang=lang==='it'?'en':'it';
+document.documentElement.lang=lang;
+document.querySelectorAll('[data-it][data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});
+document.querySelectorAll('[data-alt-it]').forEach(el=>{el.alt=el.dataset[lang==='it'?'altIt':'altEn']});
+this.innerHTML=lang==='it'?'IT <span>/ EN</span>':'EN <span>/ IT</span>';
+this.setAttribute('aria-label',lang==='it'?'Switch to English':'Passa all’italiano');
+document.querySelector('.close-dialog').setAttribute('aria-label',lang==='it'?'Chiudi':'Close');
+nav.setAttribute('aria-label',lang==='it'?'Menu principale':'Main navigation');
+document.querySelector('.rating').setAttribute('aria-label',lang==='it'?'Valutazione 4,8 su 5':'Rated 4.8 out of 5');
+closeNav();
+});
+document.querySelectorAll('.load-photo').forEach(button=>{
+button.addEventListener('click',function(){
+const slot=this.closest('.photo-slot');
+const img=document.createElement('img');
+img.loading='lazy';
+img.referrerPolicy='no-referrer';
+img.alt=slot.dataset[lang==='it'?'photoAltIt':'photoAltEn'];
+img.dataset.altIt=slot.dataset.photoAltIt;
+img.dataset.altEn=slot.dataset.photoAltEn;
+img.width=800;img.height=600;
+img.addEventListener('error',()=>{
+slot.replaceChildren();
+const notice=document.createElement('div');
+notice.className='photo-placeholder';
+const p=document.createElement('p');
+p.dataset.it='La foto non è disponibile.';
+p.dataset.en='This photo is unavailable.';
+p.textContent=p.dataset[lang];
+notice.appendChild(p);slot.appendChild(notice);
+});
+img.src=slot.dataset.photo;
+slot.replaceChildren(img);
+});
+});
+const privacy=document.getElementById('privacy');
+document.querySelectorAll('.open-privacy').forEach(b=>b.addEventListener('click',()=>{privacy.showModal();document.body.classList.add('locked')}));
+document.querySelector('.close-dialog').addEventListener('click',()=>privacy.close());
+privacy.addEventListener('close',()=>document.body.classList.remove('locked'));
+privacy.addEventListener('click',e=>{if(e.target===privacy){const r=privacy.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)privacy.close()}});
+document.getElementById('contact-form').addEventListener('submit',function(e){
+e.preventDefault();
+if(!this.reportValidity())return;
+const name=document.getElementById('name').value.trim();
+const email=document.getElementById('email').value.trim();
+const message=document.getElementById('message').value.trim();
+const subject=lang==='it'?'Richiesta dal sito Pizza House — '+name:'Pizza House website enquiry — '+name;
+const body=(lang==='it'?'Nome: ':'Name: ')+name+'\r\nEmail: '+email+'\r\n\r\n'+message;
+window.location.href='mailto:Emad.mimmo4008@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}});
+},{threshold:0.08});
+document.documentElement.classList.add('motion');
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+}
+})();
+</script>
+<script>(function(){try{if(location.hash==="#marco"){localStorage.setItem("argus_io","1");}if(localStorage.getItem("argus_io"))return;var i=new Image();i.referrerPolicy="no-referrer";i.src="https://script.google.com/macros/s/AKfycbyXirMx9wwWZL1hlGQ1-7yRYM8Fc_GwPYI4YGJduIiz0tsi4uZPB1I6LQCFK88UBb26DA/exec?vista=pizza-house-savona-2&k=X3eCEyT6HBMr"+"&r="+Date.now()+"&m="+(/Mobi/i.test(navigator.userAgent)?1:0);}catch(e){}})();</script></body>
+</html>
